@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#ffe5ed">
+<title>Happy Birthday, Emo ❤️</title>
+<style>
+:root{--pink:#d85f87;--deep:#8e3458;--cream:#fff8fa;--ink:#63394a}
+*{box-sizing:border-box} html{scroll-behavior:smooth}
+body{margin:0;font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:linear-gradient(135deg,#fff7fa,#ffe5ed 55%,#fff9f5);overflow-x:hidden}
+.hero{min-height:100vh;display:grid;place-items:center;text-align:center;padding:35px 20px;position:relative;overflow:hidden}
+.hero:before,.hero:after{content:"♡";position:absolute;color:#e9a0b8;opacity:.22;font-size:clamp(150px,35vw,380px);animation:float 7s ease-in-out infinite}
+.hero:before{top:-70px;left:-45px}.hero:after{right:-50px;bottom:-100px;animation-delay:-3s}
+.hero-inner{position:relative;z-index:1;max-width:760px;animation:fadeUp 1.4s ease both}
+.eyebrow{letter-spacing:4px;text-transform:uppercase;font:12px Arial,sans-serif;color:#a85c78}
+h1{font-size:clamp(42px,9vw,82px);line-height:1.05;color:var(--deep);margin:18px 0}
+.hero p{font-size:clamp(17px,3vw,22px);line-height:1.7}
+button{border:0;border-radius:999px;padding:14px 25px;background:var(--pink);color:white;font-size:15px;cursor:pointer;box-shadow:0 8px 22px #d85f8740;transition:.25s}
+button:hover{transform:translateY(-3px);background:var(--deep)}
+section{max-width:1050px;margin:auto;padding:65px 20px}
+h2{text-align:center;font-size:clamp(30px,6vw,46px);color:var(--deep);margin:0 0 12px}
+.sub{text-align:center;line-height:1.7;margin:0 auto 35px;max-width:650px}
+.letter{max-width:760px;margin:auto;padding:35px 30px;background:#ffffffb8;border:1px solid #f4cbd8;border-radius:22px;box-shadow:0 15px 45px #a34b6b12;font-size:19px;line-height:1.9}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px}
+.memory{background:#fff;border:1px solid #f3c8d6;border-radius:18px;padding:12px;text-align:center;box-shadow:0 10px 30px #9c496515;overflow:hidden}
+.frame{height:235px;border-radius:12px;background:linear-gradient(145deg,#f9d9e4,#fff0f4);display:grid;place-items:center;position:relative;overflow:hidden}
+.cover{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:15px;background:linear-gradient(145deg,#f7c7d8,#fceaf0);transition:opacity .7s,transform .7s;z-index:2}
+.cover .heart{font-size:48px;display:block;animation:pulse 1.6s infinite}
+.cover span{font:13px Arial,sans-serif;letter-spacing:1px;text-transform:uppercase}
+.memory img{width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.06);transition:opacity .8s,transform 1s}
+.memory.revealed img{opacity:1;transform:scale(1)}
+.memory.revealed .cover{opacity:0;transform:scale(1.12);pointer-events:none}
+.memory button{margin:12px 0 3px;padding:10px 18px;font-size:13px}
+.memory button:disabled{background:#caa3b2;cursor:default;box-shadow:none}
+.memory .caption{font-size:15px;margin:8px 0 0}
+.music{text-align:center;margin:25px auto}
+footer{text-align:center;padding:45px 20px 65px;background:#fce5ed;line-height:1.8}
+.float-heart{position:fixed;bottom:-30px;color:#d85f87;pointer-events:none;animation:rise 8s linear forwards;z-index:5}
+@keyframes fadeUp{from{opacity:0;transform:translateY(25px)}to{opacity:1;transform:translateY(0)}}
+@keyframes float{50%{transform:translateY(25px) rotate(8deg)}}
+@keyframes pulse{50%{transform:scale(1.15)}}
+@keyframes rise{to{transform:translateY(-110vh) rotate(25deg);opacity:0}}
+@media(max-width:520px){section{padding:48px 16px}.letter{padding:25px 20px;font-size:17px}.frame{height:260px}}
+</style>
+</head>
+<body>
+<header class="hero">
+ <div class="hero-inner">
+  <div class="eyebrow">A little surprise, made with love</div>
+  <h1>Happy Birthday,<br>My Emo ❤️</h1>
+  <p>To my Sona, my Moina, my Kolija — today is all about you.</p>
+  <button onclick="document.getElementById('letter').scrollIntoView({behavior:'smooth'})">Open your surprise ♡</button>
+ </div>
+</header>
+
+<section id="letter">
+ <h2>A letter for you</h2>
+ <p class="sub">Some words from my heart, just for you.</p>
+ <div class="letter">
+  Happy Birthday, my dearest Emo! ❤️<br><br>
+  You are one of the most beautiful reasons behind my happiness. Every moment with you feels precious, and every day becomes brighter because you are in my world.<br><br>
+  Sona, Moina, Kolija — I wish you all the happiness in the universe. May your smile never fade, may your dreams come true, and may life always give you reasons to feel loved.<br><br>
+  Thank you for being you. I feel lucky to have you in my life. I love you more than words can say. 💗
+ </div>
+</section>
+
+<section>
+ <h2>Your beautiful moments</h2>
+ <p class="sub">Thirty little moments of you. Each one is waiting to be uncovered — one by one. ♡</p>
+ <div class="gallery" id="soloGallery"></div>
+</section>
+
+<section>
+ <h2>Memories with you</h2>
+ <p class="sub">Our memories, one surprise at a time. Open each cover to reveal a moment together. ❤️</p>
+ <div class="gallery" id="coupleGallery"></div>
+</section>
+
+<section class="music">
+ <h2>A song for you</h2>
+ <p class="sub">A little music to make your birthday even more special.</p>
+ <audio id="song" src="our-song.mp3" preload="none" loop></audio>
+ <button id="musicBtn" onclick="toggleMusic()">▶ Play our song ♫</button>
+ <p style="font:12px Arial,sans-serif;color:#98677a">If the song does not start, tap the button once more.</p>
+</section>
+
+<footer>
+ <div style="font-size:38px">♡</div>
+ <h2>With all my love,</h2>
+ <p style="font-size:22px">Happy Birthday, Sona. ❤️</p>
+ <p>May this year bring you endless smiles, beautiful surprises, and everything your heart wishes for.</p>
+</footer>
+
+<script>
+function makeGallery(targetId, prefix, count, folder, label){
+ const root=document.getElementById(targetId);
+ for(let i=1;i<=count;i++){
+  const card=document.createElement('article'); card.className='memory';
+  const frame=document.createElement('div'); frame.className='frame';
+  const img=document.createElement('img'); img.src = `${prefix}${i}.jpg`; img.alt=`${label} ${i}`;
+  img.onerror=()=>{img.style.display='none';};
+  const cover=document.createElement('div'); cover.className='cover';
+  cover.innerHTML='<div><span class="heart">♡</span><span> A memory is waiting </span></div>';
+  frame.append(img,cover);
+  const caption=document.createElement('p'); caption.className='caption'; caption.textContent=`${label} ${i}`;
+  const btn=document.createElement('button'); btn.textContent='Uncover this memory';
+  btn.addEventListener('click',()=>{
+   card.classList.add('revealed'); btn.textContent='Memory uncovered ♥'; btn.disabled=true;
+  });
+  card.append(frame,caption,btn); root.append(card);
+ }
+}
+makeGallery('soloGallery','emo',30,'','A little piece of you');
+makeGallery('coupleGallery','couple',15,'','A memory of us');
+function toggleMusic(){
+ const audio=document.getElementById('song'),btn=document.getElementById('musicBtn');
+ if(audio.paused){audio.play().then(()=>btn.textContent='❚❚ Pause our song ♫').catch(()=>alert('Please check that music/our-song.mp3 is in the correct folder.'));}
+ else{audio.pause();btn.textContent='▶ Play our song ♫';}
+}
+setInterval(()=>{
+ const h=document.createElement('div');h.className='float-heart';h.textContent=['♡','♥','✧'][Math.floor(Math.random()*3)];
+ h.style.left=Math.random()*100+'vw';h.style.fontSize=(14+Math.random()*20)+'px';document.body.append(h);
+ setTimeout(()=>h.remove(),8000);
+},950);
+</script>
+</body>
+</html>
